@@ -1,0 +1,5 @@
+{
+  "name": "Video Frame Extractor",
+  "description": "A client-side video processing tool that validates video files, extracts metadata (duration/resolution), and generates candidate frames within a specific safe zone, mimicking backend video processing logic.",
+  "requestFramePermissions": []
+}
